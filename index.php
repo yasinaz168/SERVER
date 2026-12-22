@@ -23,7 +23,7 @@
     <section class="hero">
         <div class="container">
             <div class="hero-content">
-                <h1>Selamat Datang di Website Kami</h1>
+                <h1>Selamat Datang di Website Saya</h1>
                 <p>Solusi terbaik untuk kebutuhan digital Anda</p>
                 <a href="about.php" class="btn">Pelajari Lebih Lanjut</a>
             </div>
